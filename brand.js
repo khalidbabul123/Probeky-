@@ -1,16 +1,3 @@
-const metaPixelScript = document.createElement('script');
-metaPixelScript.textContent = `!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1108979748769426');
-fbq('track', 'PageView');`;
-document.head.append(metaPixelScript);
-
 const brandScript = document.currentScript;
 const brandRoot = new URL('.', brandScript.src);
 const brandUrl = (path) => new URL(path, brandRoot).href;
@@ -111,7 +98,7 @@ footer.innerHTML = `
       <nav class="brand-footer-socials" aria-label="Social media">
         <a href="https://www.instagram.com/probkey12/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         <a href="https://www.facebook.com/khalidahmed23" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
-        <a href="https://www.linkedin.com/in/probkey-solutions-2374743a4/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/khalid-ahmed-102287401/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a href="https://wa.me/923151204969" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
       </nav>
     </div>
